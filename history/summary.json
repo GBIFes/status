@@ -343,16 +343,16 @@
     "url": "https://especies.gbif.es",
     "icon": "https://icons.duckduckgo.com/ip3/especies.gbif.es.ico",
     "slug": "species-service-bie",
-    "status": "down",
+    "status": "up",
     "uptime": "97.37%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.47%",
-    "time": 644,
+    "time": 643,
     "timeDay": 406,
-    "timeWeek": 613,
-    "timeMonth": 611,
+    "timeWeek": 593,
+    "timeMonth": 605,
     "timeYear": 647,
     "dailyMinutesDown": {
       "2026-02-06": 31,
@@ -380,7 +380,7 @@
       "2026-08-10": 148,
       "2026-09-16": 165,
       "2026-10-05": 224,
-      "2026-12-08": 2
+      "2026-12-08": 6
     }
   },
   {
