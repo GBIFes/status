@@ -1,7 +1,7 @@
 url: https://registros.gbif.es/occurrences/search?q=taxa:%22Lynx%20pardinus%22
 status: up
 code: 200
-responseTime: 1478
-lastUpdated: 2026-12-09T07:25:06.473Z
+responseTime: 1103
+lastUpdated: 2026-12-10T10:59:37.279Z
 startTime: 2026-10-28T11:30:58.860Z
 generator: Upptime <https://github.com/upptime/upptime>
