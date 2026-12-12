@@ -1,7 +1,7 @@
 url: https://alertas.gbif.es
-status: down
-code: 502
-responseTime: 498
-lastUpdated: 2026-12-12T23:23:33.959Z
+status: up
+code: 200
+responseTime: 1835
+lastUpdated: 2026-12-12T23:28:50.818Z
 startTime: 2022-06-14T08:00:42.000Z
 generator: Upptime <https://github.com/upptime/upptime>
