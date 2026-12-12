@@ -1183,16 +1183,16 @@
     "url": "https://logger.gbif.es/service/logger/reasons",
     "icon": "https://icons.duckduckgo.com/ip3/logger.gbif.es.ico",
     "slug": "logger-reasons-url",
-    "status": "down",
+    "status": "up",
     "uptime": "97.80%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "98.75%",
-    "time": 283,
-    "timeDay": 621,
+    "time": 284,
+    "timeDay": 581,
     "timeWeek": 501,
-    "timeMonth": 429,
+    "timeMonth": 431,
     "timeYear": 330,
     "dailyMinutesDown": {
       "2026-02-03": 52,
@@ -1221,7 +1221,7 @@
       "2026-08-10": 61,
       "2026-09-01": 290,
       "2026-10-05": 137,
-      "2026-12-12": 2
+      "2026-12-12": 5
     }
   },
   {
