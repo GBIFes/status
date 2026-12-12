@@ -1,7 +1,7 @@
 url: https://auth.gbif.es/cas
-status: up
-code: 200
-responseTime: 2001
-lastUpdated: 2026-12-12T12:03:33.210Z
+status: down
+code: 502
+responseTime: 517
+lastUpdated: 2026-12-12T20:03:15.518Z
 startTime: 2022-06-14T08:00:45.000Z
 generator: Upptime <https://github.com/upptime/upptime>
