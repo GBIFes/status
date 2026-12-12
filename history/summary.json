@@ -81,17 +81,17 @@
     "url": "https://alertas.gbif.es",
     "icon": "https://icons.duckduckgo.com/ip3/alertas.gbif.es.ico",
     "slug": "alerts-service",
-    "status": "down",
+    "status": "up",
     "uptime": "99.44%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.05%",
-    "time": 5060,
-    "timeDay": 1592,
-    "timeWeek": 1740,
-    "timeMonth": 1641,
-    "timeYear": 4529,
+    "time": 5062,
+    "timeDay": 1736,
+    "timeWeek": 1771,
+    "timeMonth": 1652,
+    "timeYear": 4523,
     "dailyMinutesDown": {
       "2026-01-31": 122,
       "2026-02-04": 55,
@@ -135,7 +135,7 @@
       "2026-09-16": 277,
       "2026-10-05": 248,
       "2026-11-06": 18,
-      "2026-12-12": 2
+      "2026-12-12": 5
     }
   },
   {
@@ -143,17 +143,17 @@
     "url": "https://auth.gbif.es/apikey",
     "icon": "https://icons.duckduckgo.com/ip3/auth.gbif.es.ico",
     "slug": "apikey-service",
-    "status": "down",
+    "status": "up",
     "uptime": "98.40%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.17%",
-    "time": 1057,
-    "timeDay": 1005,
-    "timeWeek": 1290,
+    "time": 1058,
+    "timeDay": 1078,
+    "timeWeek": 1283,
     "timeMonth": 1232,
-    "timeYear": 1190,
+    "timeYear": 1191,
     "dailyMinutesDown": {
       "2026-02-06": 32,
       "2026-02-07": 282,
@@ -192,7 +192,7 @@
       "2026-07-23": 9,
       "2026-08-10": 168,
       "2026-10-05": 243,
-      "2026-12-12": 2
+      "2026-12-12": 5
     }
   },
   {
@@ -200,17 +200,17 @@
     "url": "https://auth.gbif.es/cas",
     "icon": "https://icons.duckduckgo.com/ip3/auth.gbif.es.ico",
     "slug": "cas-service",
-    "status": "down",
+    "status": "up",
     "uptime": "99.04%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.17%",
-    "time": 1100,
-    "timeDay": 1259,
-    "timeWeek": 1692,
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.16%",
+    "time": 1102,
+    "timeDay": 1382,
+    "timeWeek": 1685,
     "timeMonth": 1615,
-    "timeYear": 1313,
+    "timeYear": 1314,
     "dailyMinutesDown": {
       "2026-02-06": 59,
       "2026-02-07": 249,
@@ -248,7 +248,7 @@
       "2026-08-10": 163,
       "2026-09-03": 203,
       "2026-10-05": 238,
-      "2026-12-12": 2
+      "2026-12-12": 5
     }
   },
   {
@@ -297,16 +297,16 @@
     "url": "https://auth.gbif.es/userdetails",
     "icon": "https://icons.duckduckgo.com/ip3/auth.gbif.es.ico",
     "slug": "userdetails-service",
-    "status": "down",
+    "status": "up",
     "uptime": "98.48%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.10%",
-    "time": 814,
-    "timeDay": 1090,
-    "timeWeek": 1269,
-    "timeMonth": 1277,
+    "time": 815,
+    "timeDay": 1113,
+    "timeWeek": 1257,
+    "timeMonth": 1274,
     "timeYear": 956,
     "dailyMinutesDown": {
       "2026-01-16": 28,
@@ -339,7 +339,7 @@
       "2026-10-05": 229,
       "2026-10-23": 8,
       "2026-10-22": 146,
-      "2026-12-12": 1
+      "2026-12-12": 5
     }
   },
   {
