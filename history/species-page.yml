@@ -1,7 +1,7 @@
 url: https://especies.gbif.es/species/2978223
-status: down
-code: 502
-responseTime: 500
-lastUpdated: 2026-12-12T23:41:05.142Z
+status: up
+code: 200
+responseTime: 1527
+lastUpdated: 2026-12-12T23:46:24.292Z
 startTime: 2024-02-21T08:07:52.216Z
 generator: Upptime <https://github.com/upptime/upptime>
