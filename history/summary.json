@@ -2216,17 +2216,19 @@
     "url": "https://sync.gbif.es/disco/ping",
     "icon": "https://icons.duckduckgo.com/ip3/sync.gbif.es.ico",
     "slug": "syncthing-discovery-sync-gbif-es",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.75%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 464,
-    "timeDay": 497,
-    "timeWeek": 465,
-    "timeMonth": 442,
+    "timeDay": 487,
+    "timeWeek": 467,
+    "timeMonth": 443,
     "timeYear": 464,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 4
+    }
   }
 ]
