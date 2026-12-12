@@ -1,7 +1,7 @@
 url: https://auth.gbif.es/userdetails
-status: down
-code: 502
-responseTime: 675
-lastUpdated: 2026-12-12T20:03:37.739Z
+status: up
+code: 200
+responseTime: 1161
+lastUpdated: 2026-12-12T20:08:13.138Z
 startTime: 2022-06-14T08:00:47.000Z
 generator: Upptime <https://github.com/upptime/upptime>
