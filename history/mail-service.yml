@@ -1,7 +1,7 @@
 url: https://mail.gbif.es
-status: down
-code: 502
-responseTime: 3468
-lastUpdated: 2026-12-12T23:57:18.742Z
+status: up
+code: 200
+responseTime: 601
+lastUpdated: 2026-12-13T00:02:58.371Z
 startTime: 2025-02-27T08:03:47.594Z
 generator: Upptime <https://github.com/upptime/upptime>
