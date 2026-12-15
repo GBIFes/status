@@ -1,7 +1,7 @@
 url: https://data-quality.gbif.es/api/v1/data-profiles?enabled=true
 status: up
 code: 200
-responseTime: 426
-lastUpdated: 2026-12-14T10:24:12.731Z
+responseTime: 535
+lastUpdated: 2026-12-15T16:21:02.742Z
 startTime: 2022-10-27T09:10:01.000Z
 generator: Upptime <https://github.com/upptime/upptime>
