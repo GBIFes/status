@@ -167,6 +167,11 @@ sites:
   - name: eLearning GBIF.es
     url: https://elearning.gbif.es/
     __dangerous__body_down_if_text_missing: "Virtual GBIF"
+  # Chamilo 3 (2026-12-17): la portada es una app Vue; el catalogo publico sale
+  # de la API, que solo lista cursos si la BD responde y el catalogo esta abierto.
+  - name: eLearning GBIF.es catálogo
+    url: https://elearning.gbif.es/api/public_courses?itemsPerPage=1
+    __dangerous__body_down_if_text_missing: "schema.org"
   - name: Repositorio APT
     url: https://apt.gbif.es
   # recibio.net es una copia estatica en picapica desde el 2026-11-19 (el WordPress
