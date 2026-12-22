@@ -1,7 +1,7 @@
 url: https://especies-ws.gbif.es
-status: down
-code: 502
-responseTime: 441
-lastUpdated: 2026-12-22T21:35:21.222Z
+status: up
+code: 200
+responseTime: 392
+lastUpdated: 2026-12-22T21:42:13.244Z
 startTime: 2022-06-14T08:00:49.000Z
 generator: Upptime <https://github.com/upptime/upptime>
