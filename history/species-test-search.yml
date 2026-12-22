@@ -1,7 +1,7 @@
 url: https://especies.gbif.es/search?q=acacia
-status: down
-code: 502
-responseTime: 351
-lastUpdated: 2026-12-22T21:35:51.824Z
+status: up
+code: 200
+responseTime: 535
+lastUpdated: 2026-12-22T21:42:20.264Z
 startTime: 2023-09-19T04:36:10.766Z
 generator: Upptime <https://github.com/upptime/upptime>
