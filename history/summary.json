@@ -571,12 +571,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.74%",
+    "uptimeYear": "98.75%",
     "time": 342,
     "timeDay": 485,
     "timeWeek": 585,
     "timeMonth": 559,
-    "timeYear": 419,
+    "timeYear": 420,
     "dailyMinutesDown": {
       "2025-12-26": 61,
       "2025-12-27": 49,
@@ -952,7 +952,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/data-quality.gbif.es.ico",
     "slug": "data-quality-profiles",
     "status": "up",
-    "uptime": "98.07%",
+    "uptime": "98.08%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -1664,7 +1664,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/datos-sensibles.gbif.es.ico",
     "slug": "sensitive-data-service-correct-name-index",
     "status": "up",
-    "uptime": "99.01%",
+    "uptime": "99.02%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -1935,11 +1935,11 @@
     "url": "https://csic.gbif.es",
     "icon": "https://icons.duckduckgo.com/ip3/csic.gbif.es.ico",
     "slug": "csic-hub",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.76%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
     "time": 599,
     "timeDay": 416,
@@ -1947,7 +1947,8 @@
     "timeMonth": 589,
     "timeYear": 600,
     "dailyMinutesDown": {
-      "2026-05-26": 187
+      "2026-05-26": 187,
+      "2026-12-25": 4
     }
   },
   {
@@ -1955,36 +1956,40 @@
     "url": "https://csic.gbif.es/registros/occurrences/search?q=*:*",
     "icon": "https://icons.duckduckgo.com/ip3/csic.gbif.es.ico",
     "slug": "csic-hub-registros",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.77%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 1113,
     "timeDay": 853,
     "timeWeek": 1014,
     "timeMonth": 990,
     "timeYear": 1113,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-25": 3
+    }
   },
   {
     "name": "CSIC Hub especies",
     "url": "https://csic.gbif.es/especies/species/2435261",
     "icon": "https://icons.duckduckgo.com/ip3/csic.gbif.es.ico",
     "slug": "csic-hub-especies",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 827,
     "timeDay": 576,
     "timeWeek": 676,
     "timeMonth": 683,
     "timeYear": 827,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-25": 3
+    }
   },
   {
     "name": "Colecciones Botánicas Hub",
