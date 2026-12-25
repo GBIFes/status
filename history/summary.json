@@ -1935,20 +1935,20 @@
     "url": "https://csic.gbif.es",
     "icon": "https://icons.duckduckgo.com/ip3/csic.gbif.es.ico",
     "slug": "csic-hub",
-    "status": "down",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.76%",
-    "uptimeWeek": "99.97%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
     "time": 599,
-    "timeDay": 416,
-    "timeWeek": 597,
-    "timeMonth": 589,
+    "timeDay": 556,
+    "timeWeek": 610,
+    "timeMonth": 592,
     "timeYear": 600,
     "dailyMinutesDown": {
       "2026-05-26": 187,
-      "2026-12-25": 4
+      "2026-12-25": 5
     }
   },
   {
@@ -1956,19 +1956,19 @@
     "url": "https://csic.gbif.es/registros/occurrences/search?q=*:*",
     "icon": "https://icons.duckduckgo.com/ip3/csic.gbif.es.ico",
     "slug": "csic-hub-registros",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.77%",
-    "uptimeWeek": "99.97%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
     "uptimeMonth": "99.99%",
-    "uptimeYear": "100.00%",
+    "uptimeYear": "99.99%",
     "time": 1113,
-    "timeDay": 853,
-    "timeWeek": 1014,
-    "timeMonth": 990,
+    "timeDay": 979,
+    "timeWeek": 1025,
+    "timeMonth": 993,
     "timeYear": 1113,
     "dailyMinutesDown": {
-      "2026-12-25": 3
+      "2026-12-25": 5
     }
   },
   {
@@ -1976,19 +1976,19 @@
     "url": "https://csic.gbif.es/especies/species/2435261",
     "icon": "https://icons.duckduckgo.com/ip3/csic.gbif.es.ico",
     "slug": "csic-hub-especies",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
     "uptimeMonth": "99.99%",
-    "uptimeYear": "100.00%",
-    "time": 827,
-    "timeDay": 576,
-    "timeWeek": 676,
-    "timeMonth": 683,
-    "timeYear": 827,
+    "uptimeYear": "99.99%",
+    "time": 828,
+    "timeDay": 713,
+    "timeWeek": 697,
+    "timeMonth": 688,
+    "timeYear": 828,
     "dailyMinutesDown": {
-      "2026-12-25": 3
+      "2026-12-25": 5
     }
   },
   {
