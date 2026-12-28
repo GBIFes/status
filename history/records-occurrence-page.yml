@@ -1,7 +1,7 @@
 url: https://registros.gbif.es/occurrences/ff4d6474-6108-4201-baec-acf7df18ad65
-status: up
+status: down
 code: 200
-responseTime: 900
-lastUpdated: 2026-12-27T02:10:32.812Z
+responseTime: 801
+lastUpdated: 2026-12-28T00:51:55.427Z
 startTime: 2026-10-28T11:30:59.901Z
 generator: Upptime <https://github.com/upptime/upptime>
