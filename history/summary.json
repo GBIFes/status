@@ -678,19 +678,19 @@
     "url": "https://registros.gbif.es/occurrences/ff4d6474-6108-4201-baec-acf7df18ad65",
     "icon": "https://icons.duckduckgo.com/ip3/registros.gbif.es.ico",
     "slug": "records-occurrence-page",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 899,
-    "timeDay": 851,
-    "timeWeek": 926,
-    "timeMonth": 924,
-    "timeYear": 899,
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.62%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 902,
+    "timeDay": 924,
+    "timeWeek": 943,
+    "timeMonth": 928,
+    "timeYear": 902,
     "dailyMinutesDown": {
-      "2026-12-28": 2
+      "2026-12-28": 5
     }
   },
   {
@@ -741,19 +741,19 @@
     "url": "https://registros-ws.gbif.es/occurrence/ff4d6474-6108-4201-baec-acf7df18ad65",
     "icon": "https://icons.duckduckgo.com/ip3/registros-ws.gbif.es.ico",
     "slug": "records-web-services-occurrence",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 568,
-    "timeDay": 581,
-    "timeWeek": 702,
-    "timeMonth": 584,
-    "timeYear": 568,
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 571,
+    "timeDay": 664,
+    "timeWeek": 716,
+    "timeMonth": 591,
+    "timeYear": 571,
     "dailyMinutesDown": {
-      "2026-12-28": 2
+      "2026-12-28": 5
     }
   },
   {
@@ -761,16 +761,16 @@
     "url": "https://colecciones.gbif.es",
     "icon": "https://icons.duckduckgo.com/ip3/colecciones.gbif.es.ico",
     "slug": "collections-service",
-    "status": "up",
+    "status": "down",
     "uptime": "98.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.22%",
-    "time": 872,
-    "timeDay": 752,
-    "timeWeek": 856,
-    "timeMonth": 838,
+    "time": 871,
+    "timeDay": 641,
+    "timeWeek": 815,
+    "timeMonth": 829,
     "timeYear": 845,
     "dailyMinutesDown": {
       "2026-02-07": 47,
@@ -797,7 +797,8 @@
       "2026-06-08": 71,
       "2026-07-24": 217,
       "2026-08-10": 109,
-      "2026-10-05": 185
+      "2026-10-05": 185,
+      "2026-12-28": 2
     }
   },
   {
@@ -805,16 +806,16 @@
     "url": "https://colecciones.gbif.es/ws",
     "icon": "https://icons.duckduckgo.com/ip3/colecciones.gbif.es.ico",
     "slug": "collections-web-services",
-    "status": "up",
+    "status": "down",
     "uptime": "98.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.32%",
-    "time": 377,
-    "timeDay": 597,
-    "timeWeek": 693,
-    "timeMonth": 670,
+    "time": 378,
+    "timeDay": 548,
+    "timeWeek": 668,
+    "timeMonth": 665,
     "timeYear": 479,
     "dailyMinutesDown": {
       "2026-02-07": 47,
@@ -838,7 +839,8 @@
       "2026-06-08": 66,
       "2026-07-24": 212,
       "2026-08-10": 105,
-      "2026-10-05": 180
+      "2026-10-05": 180,
+      "2026-12-28": 2
     }
   },
   {
@@ -846,18 +848,20 @@
     "url": "https://colecciones.gbif.es/ws/collection",
     "icon": "https://icons.duckduckgo.com/ip3/colecciones.gbif.es.ico",
     "slug": "collections-web-services-list",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 607,
-    "timeDay": 552,
-    "timeWeek": 612,
-    "timeMonth": 604,
-    "timeYear": 607,
-    "dailyMinutesDown": {}
+    "time": 605,
+    "timeDay": 523,
+    "timeWeek": 597,
+    "timeMonth": 600,
+    "timeYear": 605,
+    "dailyMinutesDown": {
+      "2026-12-28": 2
+    }
   },
   {
     "name": "Dashboard service",
