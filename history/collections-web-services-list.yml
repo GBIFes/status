@@ -1,7 +1,7 @@
 url: https://colecciones.gbif.es/ws/collection
-status: up
-code: 200
-responseTime: 552
-lastUpdated: 2026-12-27T02:10:37.292Z
+status: down
+code: 502
+responseTime: 494
+lastUpdated: 2026-12-28T00:58:13.607Z
 startTime: 2026-10-28T16:09:23.521Z
 generator: Upptime <https://github.com/upptime/upptime>
