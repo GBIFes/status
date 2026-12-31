@@ -2122,20 +2122,20 @@
     "url": "https://mail.gbif.es",
     "icon": "https://icons.duckduckgo.com/ip3/mail.gbif.es.ico",
     "slug": "mail-service",
-    "status": "down",
+    "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "99.96%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
-    "time": 808,
-    "timeDay": 646,
-    "timeWeek": 775,
-    "timeMonth": 903,
-    "timeYear": 808,
+    "time": 809,
+    "timeDay": 825,
+    "timeWeek": 820,
+    "timeMonth": 910,
+    "timeYear": 809,
     "dailyMinutesDown": {
       "2026-05-26": 187,
-      "2026-12-31": 4
+      "2026-12-31": 6
     }
   },
   {
