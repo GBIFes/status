@@ -576,7 +576,7 @@
     "timeDay": 502,
     "timeWeek": 554,
     "timeMonth": 562,
-    "timeYear": 443,
+    "timeYear": 445,
     "dailyMinutesDown": {
       "2026-01-02": 33,
       "2026-01-04": 20,
@@ -1566,7 +1566,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/listas.gbif.es.ico",
     "slug": "species-lists-service",
     "status": "up",
-    "uptime": "98.48%",
+    "uptime": "98.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -2122,19 +2122,20 @@
     "url": "https://mail.gbif.es",
     "icon": "https://icons.duckduckgo.com/ip3/mail.gbif.es.ico",
     "slug": "mail-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.74%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
-    "time": 809,
-    "timeDay": 833,
-    "timeWeek": 820,
-    "timeMonth": 916,
-    "timeYear": 809,
+    "time": 808,
+    "timeDay": 646,
+    "timeWeek": 775,
+    "timeMonth": 903,
+    "timeYear": 808,
     "dailyMinutesDown": {
-      "2026-05-26": 187
+      "2026-05-26": 187,
+      "2026-12-31": 4
     }
   },
   {
