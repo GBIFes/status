@@ -1,7 +1,7 @@
 url: https://datos-sensibles.gbif.es/api/isSensitive?scientificName=lynx%20pardinus
 status: up
 code: 200
-responseTime: 422
-lastUpdated: 2027-01-01T03:28:37.600Z
+responseTime: 368
+lastUpdated: 2027-01-02T03:02:37.146Z
 startTime: 2023-02-14T09:50:00.000Z
 generator: Upptime <https://github.com/upptime/upptime>
